@@ -25,7 +25,7 @@ consola, `coverage/lcov.info` y el reporte HTML en `coverage/lcov-report/`.
 
 ## Resultado medido
 
-Última ejecución: **45 pruebas aprobadas en 13 archivos**.
+Última ejecución: **46 pruebas aprobadas en 13 archivos**.
 
 | Métrica global | Resultado |
 |---|---:|
