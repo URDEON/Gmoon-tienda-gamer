@@ -34,4 +34,4 @@ Los ajustes destinados a la entrega transversal se mantienen en la rama local
 
 La rama final incorpora la separación del contexto del carrito, etiquetas y
 autocompletado en formularios, video embebido en el blog y documentación de
-pruebas. La ejecución actual confirma 46 pruebas Vitest aprobadas en 13 archivos.
+pruebas. La ejecución actual confirma 48 pruebas Vitest aprobadas en 15 archivos.
