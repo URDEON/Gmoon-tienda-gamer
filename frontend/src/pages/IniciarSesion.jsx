@@ -75,6 +75,7 @@ function IniciarSesion() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.email}
+              autoComplete="email"
             />
             <CampoFormulario
               name="password"
@@ -85,6 +86,7 @@ function IniciarSesion() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.password}
+              autoComplete="current-password"
             >
               <button type="button" id="boton-mostrar-contrasena" onClick={() => setVerPassword(!verPassword)}>
                 {verPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}

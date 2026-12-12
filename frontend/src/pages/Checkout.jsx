@@ -138,6 +138,7 @@ function Checkout() {
             value={datosCompra.email}
             onChange={(event) => setDatosCompra((actual) => ({ ...actual, email: event.target.value }))}
             placeholder="cliente@correo.com"
+            autoComplete="email"
           />
         </div>
         <div className="campo-compra">

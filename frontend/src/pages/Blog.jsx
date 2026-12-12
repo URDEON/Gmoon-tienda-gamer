@@ -32,6 +32,19 @@ function Blog() {
           <img src={articulo.imagen} alt={articulo.titulo} />
         </div>
         <p className="contenido-articulo">{articulo.contenido}</p>
+        <section className="video-articulo" aria-labelledby="titulo-video-articulo">
+          <h2 id="titulo-video-articulo">Video recomendado</h2>
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/8I5nJnF7zCY"
+            title="Video recomendado sobre tecnología y videojuegos"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </section>
       </article>
     )
   }
