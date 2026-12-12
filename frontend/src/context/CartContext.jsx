@@ -1,8 +1,8 @@
-import { createContext, useContext, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { obtenerPrecioFinal } from '../data/productos'
+import { CartContext } from './CartContextValue'
 
 const CLAVE_CARRITO = 'gmoon-react-carrito'
-const CartContext = createContext(null)
 
 // Lee el carrito guardado en el navegador (si no hay nada, parte vacío)
 function leerCarritoGuardado() {
@@ -71,13 +71,4 @@ export function CartProvider({ children }) {
       {children}
     </CartContext.Provider>
   )
-}
-
-// Hook para usar el carrito desde cualquier componente
-export function useCart() {
-  const contexto = useContext(CartContext)
-  if (!contexto) {
-    throw new Error('useCart debe usarse dentro de CartProvider')
-  }
-  return contexto
 }

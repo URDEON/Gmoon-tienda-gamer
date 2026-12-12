@@ -15,7 +15,7 @@ vi.mock('../data/ordenes', () => ({ guardarOrden: mocks.guardarOrden }))
 vi.mock('../context/useAuth', () => ({
   useAuth: () => ({ usuario: { id: 8, nombre: 'Ana', email: 'ana@example.com' } }),
 }))
-vi.mock('../context/CartContext', () => ({
+vi.mock('../context/CartContextValue', () => ({
   useCart: () => ({
     carrito: [{
       id: 'fc-2027-ps5',

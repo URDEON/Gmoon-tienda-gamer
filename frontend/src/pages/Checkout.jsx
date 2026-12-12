@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/useAuth'
-import { useCart } from '../context/CartContext'
+import { useCart } from '../context/CartContextValue'
 import { crearBoleta } from '../api/boletas'
 import { mensajeErrorApi } from '../api/http'
 import { formatearPrecio, obtenerPrecioFinal } from '../data/productos'
