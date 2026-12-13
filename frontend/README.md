@@ -34,4 +34,5 @@ Los ajustes destinados a la entrega transversal se mantienen en la rama local
 
 La rama final incorpora la separación del contexto del carrito, etiquetas y
 autocompletado en formularios, video embebido en el blog y documentación de
-pruebas. La ejecución actual confirma 48 pruebas Vitest aprobadas en 15 archivos.
+pruebas. La ejecución actual confirma 52 pruebas Vitest aprobadas en 17 archivos.
+La cobertura global medida es 31,31 % de líneas; ver [TESTING.md](./TESTING.md).
