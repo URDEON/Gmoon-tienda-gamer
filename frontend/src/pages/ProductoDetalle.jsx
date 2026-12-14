@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { formatearPrecio, obtenerOferta, obtenerPrecioFinal } from '../data/productos'
 import { useCatalogoEstado, useProductos } from '../hooks/useProductos'
-import { useCart } from '../context/CartContext'
+import { useCart } from '../context/CartContextValue'
 import '../styles/detalle-producto.css'
 
 function ProductoDetalle() {

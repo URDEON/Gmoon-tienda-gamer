@@ -251,19 +251,30 @@
 }
 
 .visual-nosotros {
+	position: relative;
 	min-height: 0;
-	aspect-ratio: 16 / 10;
+	aspect-ratio: 16 / 9;
 	overflow: hidden;
 	border: 1px solid #30234d;
 	background: #08080d;
 }
 
-.visual-nosotros img {
+.visual-nosotros video {
+	position: absolute;
+	inset: 0;
 	display: block;
 	width: 100%;
 	height: 100%;
-	object-fit: cover;
+	object-fit: contain;
 	object-position: center;
+}
+
+.visual-nosotros video:fullscreen,
+.visual-nosotros video:-webkit-full-screen {
+	width: 100vw;
+	height: 100vh;
+	object-fit: contain;
+	background: #08080d;
 }
 
 .contenido-nosotros h2,

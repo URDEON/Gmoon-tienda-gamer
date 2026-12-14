@@ -26,3 +26,13 @@ npm run build
 ```
 
 El checkout registra la boleta, pero no procesa pagos reales ni reserva inventario.
+
+## Rama de examen final
+
+Los ajustes destinados a la entrega transversal se mantienen en la rama local
+`examen-final`, creada desde `develop` sin modificar la rama original.
+
+La rama final incorpora la separación del contexto del carrito, etiquetas y
+autocompletado en formularios, video embebido en el blog y documentación de
+pruebas. La ejecución actual confirma 52 pruebas Vitest aprobadas en 17 archivos.
+La cobertura global medida es 31,31 % de líneas; ver [TESTING.md](./TESTING.md).

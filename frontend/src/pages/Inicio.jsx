@@ -137,7 +137,16 @@ function Inicio() {
       <section className="seccion-nosotros" id="Nosotros" aria-labelledby="titulo-nosotros">
         <div className="contenido-nosotros">
           <div className="visual-nosotros">
-            <img src="/img/Imagen_Bienvenida.png" alt="Bienvenida a Gmoon Gamer Store" />
+            <video
+              aria-label="Video de presentación de Gmoon"
+              controls
+              playsInline
+              preload="metadata"
+              poster="/img/Imagen_Bienvenida.png"
+            >
+              <source src="/video/Quien%20somos%20Gmoon.mp4" type="video/mp4" />
+              Tu navegador no admite la reproducción de video.
+            </video>
           </div>
           <div>
             <p className="etiqueta-seccion">CONOCE GMOON</p>

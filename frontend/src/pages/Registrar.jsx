@@ -83,6 +83,7 @@ function Registrar() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.nombre}
+              autoComplete="name"
             />
             <CampoFormulario
               name="email"
@@ -93,6 +94,7 @@ function Registrar() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.email}
+              autoComplete="email"
             />
             <CampoFormulario
               name="password"
@@ -103,6 +105,7 @@ function Registrar() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.password}
+              autoComplete="new-password"
             />
             <CampoFormulario
               name="confirmacion"
@@ -113,6 +116,7 @@ function Registrar() {
               onChange={manejarCambio}
               onBlur={manejarBlur}
               error={errores.confirmacion}
+              autoComplete="new-password"
             >
               <button type="button" id="boton-mostrar-contrasena-registro" onClick={() => setVerPassword(!verPassword)}>
                 {verPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
